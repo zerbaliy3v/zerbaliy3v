@@ -55,7 +55,7 @@ SLEEP LEVEL   ▰▰▱▱▱▱▱▱▱▱  LOW
 <a href="https://github.com/zerbaliy3v"><img src="https://img.shields.io/badge/github-0d1117?style=for-the-badge&logo=github&logoColor=00ff41" alt="github"></a>
 <a href="https://twitter.com/zerbaliy3v"><img src="https://img.shields.io/badge/twitter-0d1117?style=for-the-badge&logo=x&logoColor=00ff41" alt="twitter"></a>
 <a href="https://linkedin.com/in/x4n"><img src="https://img.shields.io/badge/linkedin-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff41" alt="linkedin"></a>
-<a href="mailto:contact@iamhacker.az"><img src="https://img.shields.io/badge/email-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff41" alt="email"></a>
+<a href="mailto:contact@indexdot.az"><img src="https://img.shields.io/badge/email-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff41" alt="email"></a>
 </div>
 
 <hr>
